@@ -13,13 +13,13 @@
   "campaigns": [
 
     {
-      "id": "lc-radio-tv-publicidad-planeacion",
+      "id": "lc-radio-publicidad-planeacion",
       "enabled": true,
       "type": "own",
       "priority": 999,
       "startDate": "2026-11-28",
       "endDate": "2027-12-31",
-      "apps": ["lc-radio, lc-tv"],
+      "apps": ["lc-radio,lc-tv"],
       "title": "Sistema publicitario en planeación",
       "description": "El sistema publicitario de LC Radio Universal se encuentra actualmente en planeación. Próximamente encontrarás aquí nuevas promociones y proyectos de LC. El equipo de LC te desea una Feliz Navidad y Prospero Año Nuevo.",
       "image": "",
