@@ -50,29 +50,29 @@
 
       const today = getToday();
 
-      // Obtener todas las campañas habilitadas y vigentes
+      // Obtener campañas habilitadas y vigentes
+      // Ahora permite campañas sin enlace
       const allCampaigns = (data.campaigns || [])
         .filter(ad =>
           ad.enabled === true &&
           Array.isArray(ad.apps) &&
           (!ad.startDate || ad.startDate <= today) &&
-          (!ad.endDate || ad.endDate >= today) &&
-          ad.link
+          (!ad.endDate || ad.endDate >= today)
         );
 
-      // Buscar campañas exclusivas para esta aplicación
+      // Buscar campañas específicas de esta aplicación
       const specificAds = allCampaigns
         .filter(ad => ad.apps.includes(appId))
         .sort((a, b) =>
           (b.priority || 0) - (a.priority || 0)
         );
 
-      // Si existen campañas específicas, tienen prioridad
-      // sobre las campañas globales ("all")
+      // Las campañas específicas tienen prioridad
+      // sobre las campañas globales
       if (specificAds.length > 0) {
         ads = specificAds;
       } else {
-        // Si no hay campañas específicas, mostrar las globales
+        // Mostrar campañas globales si no hay específicas
         ads = allCampaigns
           .filter(ad => ad.apps.includes("all"))
           .sort((a, b) =>
@@ -80,8 +80,8 @@
           );
       }
 
-      // Anuncio predeterminado si no hay campañas activas
-      if (ads.length === 0 && data.default?.link) {
+      // Anuncio predeterminado si no hay campañas
+      if (ads.length === 0 && data.default?.title) {
         ads = [data.default];
       }
 
@@ -252,8 +252,17 @@
         label.textContent = ad.label || "PUBLICIDAD";
         title.textContent = ad.title || "Publicidad LC";
         description.textContent = ad.description || "";
-        link.href = safeUrl(ad.link || "");
 
+        // Permitir anuncios sin enlace
+        if (ad.link && safeUrl(ad.link) !== "#") {
+          link.href = safeUrl(ad.link);
+          link.style.display = "inline-block";
+        } else {
+          link.removeAttribute("href");
+          link.style.display = "none";
+        }
+
+        // Imagen opcional
         if (ad.image && safeUrl(ad.image) !== "#") {
           img.src = safeUrl(ad.image);
           img.hidden = false;
