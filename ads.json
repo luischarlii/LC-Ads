@@ -1,7 +1,7 @@
-
 {
   "enabled": true,
   "rotationSeconds": 12,
+
   "default": {
     "title": "Conoce los proyectos LC",
     "description": "Descubre nuestras aplicaciones y herramientas.",
@@ -9,27 +9,36 @@
     "link": "https://luischarlii.github.io/",
     "label": "PUBLICIDAD"
   },
+
   "campaigns": [
 
-{
+    {
+      "id": "lc-radio-publicidad-planeacion",
+      "enabled": true,
+      "type": "own",
+      "priority": 999,
+      "startDate": "2026-11-28",
+      "endDate": "2027-12-31",
+      "apps": ["lc-radio"],
+      "title": "Sistema publicitario en planeación",
+      "description": "El sistema publicitario de LC Radio se encuentra actualmente en planeación. Próximamente encontrarás aquí nuevas promociones y proyectos de LC.",
+      "image": "",
+      "link": "https://luischarlii.github.io/",
+      "label": "LC ADS"
+    },
 
-  "enabled": true,
+    {
+      "enabled": true,
+      "label": "MERCADO PAGO",
+      "title": "¡Hola! 👋",
+      "description": "Te regalo $100 de descuento para que uses Mercado Pago por primera vez. Tienes 7 días para usarlo y aplica para un pago de $200 🤑",
+      "image": "https://luischarlii.github.io/LC-Ads/mercadopago.png",
+      "link": "https://mpago.li/1xwA49D",
+      "apps": ["all"],
+      "priority": 100
+    },
 
-  "label": "MERCADO PAGO",
-
-  "title": "¡Hola! 👋",
-
-  "description": "Te regalo $100 de descuento para que uses Mercado Pago por primera vez. Tienes 7 días para usarlo y aplica para un pago de $200 🤑",
-
-  "image": "https://luischarlii.github.io/LC-Ads/mercadopago.png",
-
-  "link": "https://mpago.li/1xwA49D",
-  "apps": ["all"],
-
-  "priority": 100
-
-},
-{
+    {
       "id": "lc-generador-cv",
       "enabled": false,
       "type": "own",
@@ -40,100 +49,101 @@
       "title": "Genera Tu Curriculum Gratis",
       "description": "Aplicación Gratuita para generar el curriculum vitae.",
       "image": "https://luischarlii.github.io/LC-GENERADOR-CV/C.V..png",
-"link": "https://luischarlii.github.io/LC-GENERADOR-CV/",
+      "link": "https://luischarlii.github.io/LC-GENERADOR-CV/",
       "label": "PROYECTO CURRICULUM"
     },
-{
-  "id": "lc-cotizador",
-  "enabled": false,
-  "type": "own",
-  "priority": 95,
-  "startDate": "2026-11-04",
-  "endDate": "2027-12-31",
-  "apps": ["all"],
-  "title": "LC Cotizador",
-  "description": "Realiza cotizaciones de manera fácil y rápida desde tu celular.",
-  "image": "https://luischarlii.github.io/LC-Cotizador/Cotizador.png",
-  "link": "https://luischarlii.github.io/LC-Cotizador/",
-  "label": "PROYECTO COTIZADOR LC"
-},
 
-{
-  "id": "lc-calcula-pension",
-  "enabled": true,
-  "type": "own",
-  "priority": 95,
-  "startDate": "2026-11-04",
-  "endDate": "2027-12-31",
-  "apps": ["all"],
-  "title": "LC Calcula Tu Pensión",
-  "description": "Realiza el cálculo a tu pensión sin entrevistas.",
-  "image": "https://luischarlii.github.io/LC-Calculadora-De-Pensi-n-/pension.png",
-  "link": "https://luischarlii.github.io/LC-ShortLinks/calculapension",
-  "label": "CALCULA TU PENSION"
-},
-
-{
-  "id": "lc-cuenta-capcut",
-  "enabled": false,
-  "type": "own",
-  "priority": 95,
-  "startDate": "2026-11-04",
-  "endDate": "2027-12-31",
-  "apps": ["all"],
-  "title": "LC Gana Dinero Ya!!",
-  "description": "Crea tu cuenta CapCut y gana dólares creando plantillas.",
-  "image": "https://luischarlii.github.io/LC-ShortLinks/CapCut.png",
-  "link": "https://mobile.capcutshare.com/sv2/ZSb3t12Bq/",
-  "label": "CREADOR PLANTILLAS CAPCUT"
-},
-
-{
-  "id": "lc-despensa",
-  "enabled": true,
-  "type": "own",
-  "priority": 95,
-  "startDate": "2026-11-04",
-  "endDate": "2027-12-31",
-  "apps": ["all"],
-  "title": "LC Despensa Gratis",
-  "description": "Realiza tus compras y no olvides ningun articulo para tu despensa.",
-  "image": "https://luischarlii.github.io/LC-Despensa/despensa.png",
-  "link":"https://luischarlii.github.io/LC-ShortLinks/ladespensa",
-  "label": "PROYECTO DESPENSA LC"
-},
-
- 
     {
-  "id": "nrg-solar-rv",
-  "enabled": true,
-  "type": "external",
-  "priority": 90,
-  "startDate": "2026-11-03",
-  "endDate": "2027-12-31",
-  "apps": ["all"],
-  "title": "NRG Solar RV",
-  "description": "Instalación de paneles solares para tu hogar y negocio. Solicita tu cotización por WhatsApp.",
-  "image": "https://luischarlii.github.io/LC-Ads/nrg-solar-rv.png",
-  "link": "https://wa.me/526142882226",
-  "label": "ANUNCIANTE"
-},
- 
-   {
-  "id": "tiktok-destacado",
-  "enabled": true,
-  "type": "own",
-  "priority": 100,
-  "startDate": "2026-11-03",
-  "endDate": "2027-12-31",
-  "apps": ["all"],
-  "title": "Creador Digital. Solicita Tu App Personalizada",
-  "description": "Mira esta plantilla en TikTok.",
-  "image": "",
-  "link": "https://vt.tiktok.com/ZSpSG5YAs/",
-  "label": "TIKTOK"
-},
-       {
+      "id": "lc-cotizador",
+      "enabled": false,
+      "type": "own",
+      "priority": 95,
+      "startDate": "2026-11-04",
+      "endDate": "2027-12-31",
+      "apps": ["all"],
+      "title": "LC Cotizador",
+      "description": "Realiza cotizaciones de manera fácil y rápida desde tu celular.",
+      "image": "https://luischarlii.github.io/LC-Cotizador/Cotizador.png",
+      "link": "https://luischarlii.github.io/LC-Cotizador/",
+      "label": "PROYECTO COTIZADOR LC"
+    },
+
+    {
+      "id": "lc-calcula-pension",
+      "enabled": true,
+      "type": "own",
+      "priority": 95,
+      "startDate": "2026-11-04",
+      "endDate": "2027-12-31",
+      "apps": ["all"],
+      "title": "LC Calcula Tu Pensión",
+      "description": "Realiza el cálculo a tu pensión sin entrevistas.",
+      "image": "https://luischarlii.github.io/LC-Calculadora-De-Pensi-n-/pension.png",
+      "link": "https://luischarlii.github.io/LC-ShortLinks/calculapension",
+      "label": "CALCULA TU PENSION"
+    },
+
+    {
+      "id": "lc-cuenta-capcut",
+      "enabled": false,
+      "type": "own",
+      "priority": 95,
+      "startDate": "2026-11-04",
+      "endDate": "2027-12-31",
+      "apps": ["all"],
+      "title": "LC Gana Dinero Ya!!",
+      "description": "Crea tu cuenta CapCut y gana dólares creando plantillas.",
+      "image": "https://luischarlii.github.io/LC-ShortLinks/CapCut.png",
+      "link": "https://mobile.capcutshare.com/sv2/ZSb3t12Bq/",
+      "label": "CREADOR PLANTILLAS CAPCUT"
+    },
+
+    {
+      "id": "lc-despensa",
+      "enabled": true,
+      "type": "own",
+      "priority": 95,
+      "startDate": "2026-11-04",
+      "endDate": "2027-12-31",
+      "apps": ["all"],
+      "title": "LC Despensa Gratis",
+      "description": "Realiza tus compras y no olvides ningun articulo para tu despensa.",
+      "image": "https://luischarlii.github.io/LC-Despensa/despensa.png",
+      "link": "https://luischarlii.github.io/LC-ShortLinks/ladespensa",
+      "label": "PROYECTO DESPENSA LC"
+    },
+
+    {
+      "id": "nrg-solar-rv",
+      "enabled": true,
+      "type": "external",
+      "priority": 90,
+      "startDate": "2026-11-03",
+      "endDate": "2027-12-31",
+      "apps": ["all"],
+      "title": "NRG Solar RV",
+      "description": "Instalación de paneles solares para tu hogar y negocio. Solicita tu cotización por WhatsApp.",
+      "image": "https://luischarlii.github.io/LC-Ads/nrg-solar-rv.png",
+      "link": "https://wa.me/526142882226",
+      "label": "ANUNCIANTE"
+    },
+
+    {
+      "id": "tiktok-destacado",
+      "enabled": true,
+      "type": "own",
+      "priority": 100,
+      "startDate": "2026-11-03",
+      "endDate": "2027-12-31",
+      "apps": ["all"],
+      "title": "Creador Digital. Solicita Tu App Personalizada",
+      "description": "Mira esta plantilla en TikTok.",
+      "image": "",
+      "link": "https://vt.tiktok.com/ZSpSG5YAs/",
+      "label": "TIKTOK"
+    },
+
+    {
       "id": "lc-passwords",
       "enabled": true,
       "type": "own",
@@ -144,10 +154,11 @@
       "title": "LC Passwords Generador Gratis",
       "description": "Genera y guarda contraseñas confiables.",
       "image": "https://luischarlii.github.io/LC-Passwords/pass.png",
-         "link": "https://luischarlii.github.io/LC-ShortLinks/passwords",
+      "link": "https://luischarlii.github.io/LC-ShortLinks/passwords",
       "label": "LC Passwords Generador"
     },
-       {
+
+    {
       "id": "lc-ruta-gif",
       "enabled": true,
       "type": "own",
@@ -158,9 +169,10 @@
       "title": "LC Ruta-Gif Gratis",
       "description": "Manda una dirección detallada en foto gif.",
       "image": "https://luischarlii.github.io/LC-Ruta-Gif/ruta.png",
-         "link": "https://luischarlii.github.io/LC-ShortLinks/rutagif",
+      "link": "https://luischarlii.github.io/LC-ShortLinks/rutagif",
       "label": "LC Ruta Gif Generador"
     },
+
     {
       "id": "lc-radio",
       "enabled": false,
@@ -172,9 +184,10 @@
       "title": "LC Universal Radio",
       "description": "Descubre nuestra plataforma de radio por internet.",
       "image": "",
-"link": "https://luischarlii.github.io/LC-Universal-Radio/",
+      "link": "https://luischarlii.github.io/LC-Universal-Radio/",
       "label": "PROYECTO LC"
     },
+
     {
       "id": "external-demo",
       "enabled": false,
