@@ -50,20 +50,35 @@
 
       const today = getToday();
 
-      // Obtener TODAS las campañas habilitadas
-      ads = (data.campaigns || [])
+      // Obtener todas las campañas habilitadas y vigentes
+      const allCampaigns = (data.campaigns || [])
         .filter(ad =>
           ad.enabled === true &&
           Array.isArray(ad.apps) &&
-          (ad.apps.includes("all") ||
-           ad.apps.includes(appId)) &&
           (!ad.startDate || ad.startDate <= today) &&
           (!ad.endDate || ad.endDate >= today) &&
           ad.link
-        )
+        );
+
+      // Buscar campañas exclusivas para esta aplicación
+      const specificAds = allCampaigns
+        .filter(ad => ad.apps.includes(appId))
         .sort((a, b) =>
           (b.priority || 0) - (a.priority || 0)
         );
+
+      // Si existen campañas específicas, tienen prioridad
+      // sobre las campañas globales ("all")
+      if (specificAds.length > 0) {
+        ads = specificAds;
+      } else {
+        // Si no hay campañas específicas, mostrar las globales
+        ads = allCampaigns
+          .filter(ad => ad.apps.includes("all"))
+          .sort((a, b) =>
+            (b.priority || 0) - (a.priority || 0)
+          );
+      }
 
       // Anuncio predeterminado si no hay campañas activas
       if (ads.length === 0 && data.default?.link) {
@@ -270,7 +285,9 @@
         "LC Ads: campañas cargadas:",
         ads.length,
         "Aplicación:",
-        appId
+        appId,
+        "Campañas específicas:",
+        specificAds.length
       );
 
     } catch (error) {
